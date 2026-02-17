@@ -66,6 +66,9 @@ export default function Home() {
         <Button appName="web" className={styles.secondary}>
           Open alert
         </Button>
+        
+<div className={styles.ctas}>DEMO SETUP: "default-starter" / APP-1</div>
+        
       </main>
       <footer className={styles.footer}>
         <a

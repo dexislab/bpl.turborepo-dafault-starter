@@ -38,6 +38,8 @@ export default function Home() {
           <li>Save and see your changes instantly.</li>
         </ol>
 
+
+
         <div className={styles.ctas}>
           <a
             className={styles.primary}
@@ -66,6 +68,9 @@ export default function Home() {
         <Button appName="docs" className={styles.secondary}>
           Open alert
         </Button>
+        
+<div className={styles.ctas}>DEMO SETUP: "default-starter" / APP-2</div>
+        
       </main>
       <footer className={styles.footer}>
         <a
